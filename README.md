@@ -15,39 +15,35 @@
 
 > I handle the code, the infrastructure, and the visual identity — taking ideas from zero to a live, branded product. 10+ years building on the web, across products that have served thousands of users across the globe.
 
-## 🏗️ Current Projects
+#### 🏗️ Current Projects
 
 - 💌 **[Brandseal](https://gobrandseal.com)** by Wispit Ventures, my personal Venture Studio *(Dec 2025 → Present)* — A platform that helps startups manage their employee's email signatures as they grow. Shipping Q2 2026.
 
 
-## 💡 Live Apps
+#### 💡 Live Apps
 
 - 🚀 **[Founderhood](https://thefounderhood.com)** *(2018 → 2025)* — Co-founded and led all technical development for a 360° accelerator management platform. 2,300+ startups · 5,000+ users
 
-## 💻 Open Source
+#### 💻 Open Source
 
 - 📋 **[Not Another Job Board](https://github.com/dimemp/Not-another-job-board)** — A forkable job board template so anyone can spin up a curated board for their own network. 7 forks.
 - 🌐 **[Personal Portfolio](https://github.com/dimemp/personal-portfolio)** — My personal portfolio website, built on Hugo.
   
-## 🕹 Playground
+#### 🕹 Playground
 
 - 🎮 **[2048](https://dimemp.github.io/2048/)** — My fork of the classic sliding-tile puzzle. 5,000+ yearly visitors.
 - 💬 **[GaryVee Quotes](https://chromewebstore.google.com/detail/garyvee-quotes/iijdlhcakohjemfdmegjhlalpjkocael)** · [repo](https://github.com/dimemp/hustlers) — Chrome extension that surfaces a motivational quote on every new tab. 100+ users · live for nearly 10 years.
 
-## 🌐 Landing Pages
+#### 🌐 Landing Pages
 
 - 🌍 **[Greek Startup Universe](https://dimemp.github.io/gsu/)** — Landing page for an international program connecting Greek founders across Greece, Cyprus, and the Diaspora. 600+ applicants · 20,000+ visitors.
 
-## 🗄️ Legacy & Archived
+#### 🗄️ Legacy & Archived
 
 - 👗 **Suitaby** *(2016)* — A search engine for clothes that actually fit. Input your measurements and style preference; get back only garments that suit your body type. Tackled a problem apps like Stitch Fix later raised hundreds of millions solving.
 - 🎉 **PartyBuzz** *(2015 → 2016)* — Crowdsourced party logistics: guests contribute in-kind or financially to fund events, with a Group RSVP feature that required hosts to accept a whole friend group or none. Similar to Partiful later built into a $27M+ business.
 
-## 📝 Writing
-
-- [Medium → @DimitrisDimosiaris](https://medium.com/@DimitrisDimosiaris)
-
-## 🤝 Connect
+#### 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/-dimitrisdimosiaris-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimitrisdimosiaris/)
 [![X](https://img.shields.io/badge/-@DimiDimos-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/DimiDimos)
