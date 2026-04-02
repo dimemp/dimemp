@@ -40,7 +40,7 @@
 #### 🗄️ Legacy & Archived Startup Projects
 
 - 👗 **Suitaby** *(2016)* — A search engine for clothes that actually fit. Input your measurements and style preference; get back only garments that suit your body type. Tackled a problem apps like Stitch Fix later raised hundreds of millions solving.
-- 🎉 **PartyBuzz** *(2015 → 2016)* — Crowdsourced party logistics: guests contribute in-kind or financially to fund events, with a Group RSVP feature that required hosts to accept a whole friend group or none. Similar to Partiful later built into a $27M+ business.
+- 🎉 **PartyBuzz** *(2014 → 2016)* — Crowdsourced party logistics: guests contribute in-kind or financially to fund events, with a Group RSVP feature that required hosts to accept a whole friend group or none. Similar to Partiful later built into a $27M+ business.
 
 #### 🤝 Connect
 
