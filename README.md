@@ -17,7 +17,7 @@
 
 #### 🏗️ Current Project
 
-- 💌 **[Brandseal](https://gobrandseal.com)** by Wispit Ventures, my personal Venture Studio *(Dec 2025 → Present)* — A platform that helps startups manage their employee's email signatures as they grow. Shipping Q2 2026.
+- 🔬 **[Siftray](https://siftray.com/)** by Wispit Ventures, my personal Venture Studio *(Dec 2026 → Present)* — A web app that brings the Greek innovation ecosystem (labs, equipment & services, researchers, EU & national projects, and patents) into one place, connected & searchable like ChatGPT.
 
 #### 💡 App live
 
@@ -39,6 +39,7 @@
 
 #### 🗄️ Legacy & Archived Startup Projects
 
+- 💌 **Brandseal** by Wispit Ventures, my personal Venture Studio *(2025)* — A platform that helps startups manage their employee's email signatures as they grow.
 - 👗 **Suitaby** *(2016)* — A search engine for clothes that actually fit. Input your measurements and style preference; get back only garments that suit your body type. Tackled a problem apps like Stitch Fix later raised hundreds of millions solving.
 - 🎉 **PartyBuzz** *(2015 → 2016)* — Crowdsourced party logistics: guests contribute in-kind or financially to fund events, with a Group RSVP feature that required hosts to accept a whole friend group or none. Similar to Partiful later built into a $27M+ business.
 
